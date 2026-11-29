@@ -3,8 +3,13 @@
 
 |volgnummer|naam|omschrijving|nieuw/recup|kostprijs/stuk|aantal|subtotaal|
 |----------|----|------------|-----------|---------|------|---------|
-| 1 |  microcontroller  |Arduino Nano R4| Nieuw | 14,82 | 1 | 14,82 |
-| 2 |  motor  | OHMERON DCGEAR | Nieuw | 2,95 | 2 | 5,90 |
-| 3 |  H-brug  | Adafruit TB6612 | Nieuw | 9,95 | 1 | 9,95 |
-| 4 |  Sensoren  | CNY70 | Nieuw | 1,13 | 6 | 6,78 |
-| 5 |  Draadloze communicatie  | Node MCU - ESP32 - JoyIT | Nieuw | 15,90 | 1 | 15,90 |
+| 1 |  motor  | OHMERON DCGEAR 6V 200rpm | Nieuw | 2,95 | 2 | 5,90 |
+| 2 |  H-brug  | Adafruit TB6612 | Nieuw | 9,95 | 1 | 9,95 |
+| 3 |  Sensoren  | CNY70 | Nieuw | 1,13 | 6 | 6,78 |
+| 4 |  Draadloze communicatie  | Node MCU - ESP32 - JoyIT | Nieuw | 15,90 | 1 | 15,90 |
+| 5 |  Batterijhouder | 4x AA-cel houder met draden | Nieuw | 1,20 | 1 | 1,20 |
+| 6 |  Wielen | DC Gearbox wiel 65mm voor DCGEAR | Nieuw | 2,20 | 2 | 4,40 |
+| 7 |  Hoekprofiel  | meccano metalen hoekprofiel 5,5x1cm | Recup | - | 2 | - |
+| 8 |  Weerstanden  | 6x4k7Ω, 3x180Ω | Nieuw | 0,02286885 | 9 | 0,2058 |
+| 9 |  Condensatoren  | 6x, 1x | Nieuw | 0,02286885 | 9 | 0,2058 |
+
