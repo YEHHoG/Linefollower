@@ -2,7 +2,6 @@
 minimale hard- en software waarmee aangetoond wordt dat duplex kan gecommuniceerd worden tussen de microcontroller en een smartphone, gebruik makend van [programma] (in te vullen)
 <br />
 
-
 ### configuratie
 
 Smartphone: Download Serial Bluetooth Terminal uit de Playstore en geef het toegang tot Bluetooth
