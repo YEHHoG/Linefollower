@@ -4,56 +4,8 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 1. Aansluitschema
 
-## Aansluitschema
-
 ![ESP32 TB6612 aansluitschema](ESP32_TB6612_EasyEDA_preview.png)
 
-                4x AA BATTERIJHOUDER
-                  (6V nominaal)
-
-               + 6V ───────────────┐
-                                   │
-                                   ├──── VM (TB6612)
-                                   │
-                              ┌────┴────┐
-                              │  100nF  │
-                              │   COND. │
-                              └────┬────┘
-                                   │
-               - GND ──────────────┴──── GND (TB6612)
-                  │
-                  └───────────────────── GND (ESP32)
-
-
-       ESP32 DEVKIT                 ADAFRUIT TB6612
-        ┌──────────────┐             ┌─────────────────┐
-        │              │             │                 │
-        │  3V3 ────────┼─────────────┤ VCC             │
-        │  3V3 ────────┼─────────────┤ STBY            │
-        │              │             │                 │
-        │  GPIO 5 ─────┼─────────────┤ PWMA            │
-        │  GPIO 18 ────┼─────────────┤ AIN1            │
-        │  GPIO 19 ────┼─────────────┤ AIN2            │
-        │              │             │                 │
-        │  GPIO 23 ────┼─────────────┤ PWMB            │
-        │  GPIO 21 ────┼─────────────┤ BIN1            │
-        │  GPIO 22 ────┼─────────────┤ BIN2            │
-        │              │             │                 │
-        │  GND ────────┼─────────────┤ GND             │
-        │              │             │                 │
-        │              │             │ AO1 ───────┐    │
-        │              │             │            │    │
-        │              │             │ AO2 ───────┤    │
-        │              │             │            │    │
-        │              │             │     LINKERMOTOR │
-        │              │             │                 │
-        │              │             │ BO1 ───────┐    │
-        │              │             │            │    │
-        │              │             │ BO2 ───────┤    │
-        │              │             │            │    │
-        │              │             │   RECHTERMOTOR  │
-        │              │             │                 │
-        └──────────────┘             └─────────────────┘
 2. Hoe gebruik je de code?
 	- Upload de code naar je ESP32.
 	- Open de Serial Monitor in Arduino IDE.
