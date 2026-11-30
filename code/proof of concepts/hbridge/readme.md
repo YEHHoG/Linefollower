@@ -6,7 +6,7 @@ minimale hard- & software + stappenplan dat aantoont dat 2 motoren onafhankelijk
 
 ## Aansluitschema
 
-![ESP32 TB6612 aansluitschema](images/ESP32_TB6612_EasyEDA_preview.png)
+![ESP32 TB6612 aansluitschema](ESP32_TB6612_EasyEDA_preview.png)
 
                 4x AA BATTERIJHOUDER
                   (6V nominaal)
