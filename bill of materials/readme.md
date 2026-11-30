@@ -11,5 +11,6 @@
 | 6 |  Wielen | DC Gearbox wiel 65mm voor DCGEAR | Nieuw | 2,20 | 2 | 4,40 |
 | 7 |  Hoekprofiel  | meccano metalen hoekprofiel 5,5x1cm | Recup | - | 2 | - |
 | 8 |  Weerstanden  | 6x4k7Ω, 3x180Ω | Nieuw | 0,02286885 | 9 | 0,2058 |
-| 9 |  Condensatoren  | 6x, 1x | Nieuw | 0,02286885 | 9 | 0,2058 |
-
+| 9 |  Condensatoren  | 6x120nF | Nieuw | 0,084375 | 6 | 0,5063 |
+| 10 |  Ontlkoppelcondensator  | 1x100µF | Nieuw | 0,25 | 1 | 0,25 |
+| | | | | | TOTAAL | 40,09 |
