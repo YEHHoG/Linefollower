@@ -13,4 +13,5 @@
 | 8 |  Weerstanden  | 6x4k7Ω, 3x180Ω | Nieuw | 0,02286885 | 9 | 0,2058 |
 | 9 |  Condensatoren  | 6x120nF | Nieuw | 0,084375 | 6 | 0,5063 |
 | 10 |  Ontlkoppelcondensator  | 1x100µF | Nieuw | 0,25 | 1 | 0,25 |
-| | | | | | TOTAAL | 40,09 |
+| 11 | Prototyping board | WR-Typ 811-2 Printplaat Hardpapier (l x b) 100 mm x 75 mm 35 µm Rastermaat 2.54 mm | Nieuw | 3,29 | 2 | 6,58 |
+| | | | | | TOTAAL | 51,67 |
