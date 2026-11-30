@@ -55,9 +55,9 @@ bestel alle componenten uit de bill of materials
 
 ## Stap 5 – Voeding aansluiten
 1. Plaats vier AA-batterijen in de batterijhouder.
-2. Verbind de positieve aansluiting van de batterijhouder met Vmotor + en - van de TB6612.
-3. Verbind de negatieve aansluiting met GND.
-4. Plaats een condensator van 100nF parallel over de = en - van de Vmotor.
+2. Verbind de positieve aansluiting van de batterijhouder met Vmotor + van de TB6612.
+3. Verbind de negatieve aansluiting met de - van Vmotor.
+4. Plaats een condensator van 100nF parallel over de + en - van de Vmotor.
 5. Verbind de VCC-aansluiting van de TB6612 met 3,3V van de ESP32.
 6. Verbind de GND van de ESP32, sensoren en motordriver met elkaar.
 7. Controleer alle voedingsaansluitingen aan de hand van het elektrische schema.
