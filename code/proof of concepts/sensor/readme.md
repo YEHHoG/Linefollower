@@ -9,7 +9,7 @@ minimale hard- en software die aantoont dat minimaal 6 sensoren onafhankelijk va
 2.Hardware opbouwen
 	- Sluit de zes fototransistoren aan.
 	- Plaats per sensor een weerstand van 4,7kΩ.
-	- Plaats per sensor een condensator van 100µF.
+	- Plaats per sensor een condensator van 100nF.
 	- Sluit de zes ADC-signalen aan op de ESP32.
 	- Verbind alle GND-aansluitingen.
 	- Maak drie takken van telkens twee IR-leds in serie.

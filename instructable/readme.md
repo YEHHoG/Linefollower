@@ -2,9 +2,6 @@
 
 Een instructable is een stappenplan - zonder verdere uitleg - hoe je vertrekkend van de bill of materials en gebruik makend van de technische tekeningen de robot kan nabouwen. Ook de nodige stappen om de microcontroller te compileren en te uploaden staan beschreven.  
 
-### stap 1
-bestel alle componenten uit de bill of materials  
-
 ## Stap 1 – Componenten bestellen
 1. Open de Bill of Materials (BOM).
 2. Bestel alle componenten.
@@ -14,7 +11,7 @@ bestel alle componenten uit de bill of materials
 2. Verbind de fototransistoren met de bijbehorende pull-upweerstanden van 4,7kΩ.
 3. Verbind iedere pull-upweerstand tussen de collector en 3,3V.
 4. Verbind iedere collector met de overeenkomstige analoge ingang van de ESP32.
-5. Plaats per sensor een condensator van 100µF tussen de collector en GND.
+5. Plaats per sensor een condensator van 100nF tussen de collector en GND.
 6. Verbind de emitter van iedere fototransistor met GND.
 7. Sluit de zes sensoren aan volgens onderstaande pinvolgorde.
 | Sensor | ESP32 GPIO |
@@ -57,10 +54,11 @@ bestel alle componenten uit de bill of materials
 1. Plaats vier AA-batterijen in de batterijhouder.
 2. Verbind de positieve aansluiting van de batterijhouder met Vmotor + van de TB6612.
 3. Verbind de negatieve aansluiting met de - van Vmotor.
-4. Plaats een condensator van 100nF parallel over de + en - van de Vmotor.
+4. Plaats een condensator van 100µF parallel over de + en - van de Vmotor.
 5. Verbind de VCC-aansluiting van de TB6612 met 3,3V van de ESP32.
 6. Verbind de GND van de ESP32, sensoren en motordriver met elkaar.
-7. Controleer alle voedingsaansluitingen aan de hand van het elektrische schema.
+7. Verbind de Vin van esp32 met de positieve kant van de batterijhouder.
+8. Controleer alle voedingsaansluitingen aan de hand van het elektrische schema.
 
 
 ## Stap 6 – Arduino IDE installeren en configureren
@@ -86,7 +84,7 @@ bestel alle componenten uit de bill of materials
 9. Wacht tot het uploadproces voltooid is.
 10. Herstart de ESP32.
 
-## Stap 11 – Bluetoothverbinding testen
+## Stap 8 – Bluetoothverbinding testen
 1. Schakel Bluetooth in op de smartphone.
 2. Zoek naar het Bluetooth-apparaat `LineFollower`.
 3. Koppel het apparaat.
@@ -95,7 +93,7 @@ bestel alle componenten uit de bill of materials
 6. Verstuur het commando `debug`.
 7. Controleer of de ESP32 de sensor- en regelinformatie terugstuurt.
 
-## Stap 12 – Sensoren kalibreren
+## Stap 9 – Sensoren kalibreren
 1. Plaats de robot op het zwarte gedeelte van de testbaan.
 2. Zorg ervoor dat alle zes sensoren volledig boven het zwarte oppervlak staan.
 3. Verstuur `calibrate black`.
@@ -105,7 +103,7 @@ bestel alle componenten uit de bill of materials
 7. Verstuur `debug`.
 8. Controleer of de zwart- en witreferentiewaarden opgeslagen zijn.
 
-## Stap 13 – Rijparameters instellen
+## Stap 10 – Rijparameters instellen
 1. Stel de gewenste cyclustijd in met `set cycle [µs]`.
 2. Stel het basisvermogen in met `set power [waarde]`.
 3. Stel de links-rechtscorrectie in met `set diff [waarde]`.
@@ -115,7 +113,7 @@ bestel alle componenten uit de bill of materials
 7. Pas de parameters aan totdat de robot de lijn stabiel volgt.
 8. Schakel de debugmodus uit met `set debug off`.
 
-## Stap 14 – Eerste testrit
+## Stap 11 – Eerste testrit
 1. Plaats de robot op een vlakke testbaan met een duidelijk zwart lijnpatroon op een witte ondergrond.
 2. Controleer of de sensoren boven de lijn gepositioneerd zijn.
 3. Zet de robot op de testbaan.
